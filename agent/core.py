@@ -171,7 +171,7 @@ class TaskSchedulerAgent:
                         content=email_content,
                         file_path=file_path
                     )
-                    return f"✅ 带附件邮件发送成功！收件人：{receiver_email}，附件：{file_path}"
+                    return f"✅✅ 带附件邮件发送成功！收件人：{receiver_email}，附件：{file_path}"
                 else:
                     # 无附件，调用你原来的方法：send_email
                     self.email_tool.send_email(
